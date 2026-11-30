@@ -1,0 +1,279 @@
+/* Main Wallet Page */
+
+.wallet-page {
+    min-height: 100vh;
+    padding: 40px 6%;
+    background: #f5f6fc;
+    color: #20243a;
+}
+
+/* Heading */
+
+.wallet-heading {
+    max-width: 1100px;
+    margin: 0 auto 30px;
+}
+
+.wallet-heading h1 {
+    font-size: 30px;
+    font-weight: 700;
+    margin: 0 0 6px;
+    color: #20243a;
+}
+
+.wallet-heading p {
+    font-size: 15px;
+    color: #858ba0;
+}
+
+/* Balance Card */
+
+.wallet-balance-card {
+    max-width: 1100px;
+    min-height: 190px;
+    padding: 30px 35px;
+    margin: 0 auto 30px;
+    border-radius: 16px;
+    background: linear-gradient(120deg, #292d62, #6366f1);
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-shadow: 0 8px 25px rgba(75, 78, 190, 0.15);
+}
+
+.wallet-balance-card p {
+    color: #e0e1ff;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.wallet-balance-card h1 {
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0 0 10px;
+    color: white;
+}
+
+.wallet-balance-card span {
+    font-size: 13px;
+    color: #d8d9ff;
+}
+
+.wallet-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.15);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 32px;
+    font-weight: 700;
+}
+
+/* Cards Layout */
+
+.wallet-container {
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Individual Cards */
+
+.wallet-card {
+    background: white;
+    padding: 28px;
+    border-radius: 15px;
+    border: 1px solid #eceef5;
+    box-shadow: 0 4px 15px rgba(30, 35, 70, 0.04);
+}
+
+.wallet-card h2 {
+    font-size: 21px;
+    color: #252945;
+    margin: 15px 0 7px;
+}
+
+.wallet-description {
+    color: #858ba0;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Icons */
+
+.wallet-card-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 11px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.add-icon {
+    background: #e5f8ed;
+    color: #20a464;
+}
+
+.send-icon {
+    background: #e9eaff;
+    color: #555ce9;
+}
+
+/* Forms */
+
+.wallet-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.wallet-card label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #424761;
+}
+
+.wallet-card input {
+    width: 100%;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #e1e4ef;
+    border-radius: 8px;
+    background: #fafbff;
+    color: #20243a;
+    font-size: 14px;
+    outline: none;
+}
+
+.wallet-card input:focus {
+    border-color: #6366f1;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+/* Amount Input */
+
+.amount-input {
+    display: flex;
+    align-items: center;
+    padding-left: 13px;
+    border: 1px solid #e1e4ef;
+    border-radius: 8px;
+    background: #fafbff;
+}
+
+.amount-input span {
+    color: #555ce9;
+    font-weight: 700;
+}
+
+.amount-input input {
+    border: none;
+    background: transparent;
+    box-shadow: none;
+}
+
+.amount-input:focus-within {
+    border-color: #6366f1;
+}
+
+/* Buttons */
+
+.wallet-card button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 10px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #555ce9;
+    color: white;
+
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.wallet-card button:hover {
+    background: #4148ce;
+}
+
+.wallet-card button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Messages */
+
+.wallet-message,
+.wallet-error {
+    max-width: 1100px;
+    margin: 20px auto 0;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.wallet-message {
+    background: #e5f8ed;
+    color: #168653;
+}
+
+.wallet-error {
+    background: #ffe8e8;
+    color: #c93636;
+}
+
+/* Footer Note */
+
+.wallet-note {
+    max-width: 1100px;
+    margin: 25px auto 0;
+    text-align: center;
+    color: #9298aa;
+    font-size: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 750px) {
+    .wallet-page {
+        padding: 25px 18px;
+    }
+
+    .wallet-container {
+        grid-template-columns: 1fr;
+    }
+
+    .wallet-balance-card {
+        padding: 25px;
+        min-height: 160px;
+    }
+
+    .wallet-balance-card h1 {
+        font-size: 27px;
+    }
+
+    .wallet-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 25px;
+    }
+}

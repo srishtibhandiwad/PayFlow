@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    background: #f5f7fb;
+    color: #20243a;
+}
+
+button {
+    font-family: inherit;
+}
+
+.app-navbar {
+    min-height: 75px;
+    padding: 15px 35px;
+    background: #171b35;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.app-logo {
+    color: #858bff;
+    font-size: 26px;
+    font-weight: 800;
+    margin-right: auto;
+    letter-spacing: -1px;
+}
+
+.nav-button {
+    background: transparent;
+    color: #c5c8dc;
+    border: none;
+    padding: 11px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.nav-button:hover {
+    background: #292e50;
+    color: white;
+}
+
+.nav-button.active {
+    background: #555ce9;
+    color: white;
+}
+
+.logout-button {
+    background: #e44d4d;
+    color: white;
+}
+
+.logout-button:hover {
+    background: #c93636;
+}
+
+@media (max-width: 700px) {
+    .app-navbar {
+        padding: 15px;
+        gap: 8px;
+    }
+
+    .app-logo {
+        width: 100%;
+        margin-bottom: 8px;
+    }
+
+    .nav-button {
+        flex: 1 1 auto;
+        padding: 10px;
+        font-size: 12px;
+    }
+}
+.notification-nav-button {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.notification-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 19px;
+    height: 19px;
+    padding: 0 5px;
+    background: #ef4444;
+    color: white;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}

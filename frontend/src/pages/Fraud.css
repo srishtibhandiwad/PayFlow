@@ -1,0 +1,151 @@
+.fraud-page {
+    min-height: 100vh;
+    padding: 40px 6%;
+    background: #f5f6fc;
+}
+
+.fraud-page h1 {
+    color: #20243a;
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.fraud-page > p {
+    color: #858ba0;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.fraud-table-container {
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 16px;
+    overflow-x: auto;
+    box-shadow: 0 5px 20px rgba(30, 35, 90, 0.05);
+}
+
+.fraud-table-container table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+.fraud-table-container th,
+.fraud-table-container td {
+    padding: 17px 15px;
+    text-align: left;
+    border-bottom: 1px solid #edf0f6;
+    font-size: 13px;
+}
+
+.fraud-table-container th {
+    color: #858ba0;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background: #fafbff;
+}
+
+.fraud-table-container td {
+    color: #41465d;
+}
+
+.fraud-table-container tbody tr:hover {
+    background: #fafaff;
+}
+
+.risk-score {
+    font-weight: 800;
+    color: #555ce9;
+}
+
+.fraud-status {
+    display: inline-block;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 0.3px;
+}
+
+.fraud-status.approved {
+    background: #d9f8e8;
+    color: #168653;
+}
+
+.fraud-status.review {
+    background: #fff0ce;
+    color: #bd8016;
+}
+
+.fraud-status.blocked {
+    background: #ffe0e0;
+    color: #d43b3b;
+}
+
+.fraud-reasons {
+    white-space: normal !important;
+    min-width: 200px;
+    max-width: 300px;
+    line-height: 1.6;
+    color: #747b91 !important;
+}
+
+.fraud-empty {
+    background: #ffffff;
+    padding: 55px 25px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(30, 35, 90, 0.05);
+}
+
+.fraud-empty h3 {
+    color: #20243a;
+    margin-bottom: 8px;
+}
+
+.fraud-empty p {
+    color: #858ba0;
+    font-size: 14px;
+}
+
+.fraud-loading,
+.fraud-error {
+    padding: 40px;
+    text-align: center;
+}
+
+.fraud-loading {
+    color: #555ce9;
+}
+
+.fraud-error {
+    color: #e44d4d;
+}
+
+@media (max-width: 768px) {
+    .fraud-page {
+        padding: 25px 18px;
+    }
+
+    .fraud-page h1 {
+        font-size: 23px;
+    }
+
+    .fraud-table-container {
+        padding: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .fraud-page {
+        padding: 20px 12px;
+    }
+
+    .fraud-table-container th,
+    .fraud-table-container td {
+        padding: 13px 10px;
+    }
+}
